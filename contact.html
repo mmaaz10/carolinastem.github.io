@@ -1,77 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" href="favicon-final.png" type="image/png" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Contact CarolinaSTEM for questions about our free STEM tutoring program, volunteer opportunities, or to learn more about our mission in North Carolina.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contact CarolinaSTEM</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Contact CarolinaSTEM for questions about our free STEM tutoring program, volunteer opportunities, or to learn more about our mission in North Carolina.">
+  <meta property="og:title" content="Contact CarolinaSTEM">
+  <meta property="og:description" content="Free one-on-one virtual STEM tutoring for North Carolina students.">
+  <meta property="og:url" content="https://carolinastem.org/contact.html">
+  <link rel="canonical" href="https://carolinastem.org/contact.html">
+  <link rel="icon" href="favicon-final.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top-nav">
   <div class="container">
-    <a href="index.html" class="logo">
-      <img src="favicon-final.png" alt="CarolinaSTEM Logo" class="logo-img">
-      <span class="logo-text">CarolinaSTEM</span>
-    </a>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="tutoring.html">Tutoring</a>
-      <a href="volunteer.html">Volunteer</a>
-      <a href="contact.html">Contact</a>
+    <a href="index.html" class="logo"><img src="favicon-final.png" alt="" class="logo-img"><span class="brand"><span><b>Carolina</b>STEM</span><small>STEM FOR EVERYONE</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav-links" id="nav">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="tutoring.html">Tutoring</a><a href="ncssm-prep.html">NCSSM Prep</a><a href="volunteer.html">Volunteer</a><a href="contact.html">Contact</a><a class="nav-cta" href="https://forms.gle/2QkSMZwcgRuzFtA59" target="_blank" rel="noopener">Request Tutoring</a>
     </nav>
   </div>
 </header>
-  <!--
- <div class="announcement" id="announcement">
-  <span>
-    🚨 Tutoring is temporarily paused until June 1st due to scheduling constraints. 
-    Please <a href="contact.html" class="announcement-link">contact us</a> to schedule sessions in June or later. 🚨
-  </span>
+<!--
+<div class="announcement" id="announcement">
+  <span>🚨 Tutoring is temporarily paused until June 1st due to scheduling constraints. Please <a href="contact.html" class="announcement-link">contact us</a> to schedule sessions in June or later. 🚨</span>
   <button class="close-btn" onclick="closeAnnouncement()">✕</button>
 </div>
-  -->
-<header class="hero about-hero">
+-->
+<main>
+<section class="hero page-hero">
   <div class="container">
-    <h1>Contact Us</h1>
-    <p class="subtitle">Have questions, suggestions, or want to get involved? Reach out to us here.</p>
-  </div>
-</header>
-
-<section class="section white-bg">
-  <div class="container text-center">
-    <h2 class="text-center">Get in Touch</h2>
-    <p>You can email us directly at:</p>
-    <p><a href="mailto:carolinastemnc@gmail.com" class="contact-email">carolinastemnc@gmail.com</a></p>
-    <p>We typically respond within 24 hours on business days.</p>
+    <h1>Contact <em>Us</em></h1>
+    <p class="subtitle">Have a question, suggestion, or just want to connect? We'd love to hear from you!</p>
   </div>
 </section>
-
+<section class="section">
+  <div class="container">
+    <div class="card contact-card">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 8l8 6 8-6"/></svg>
+      <h2>Get in <em>Touch</em></h2>
+      <p>Students, parents, and prospective volunteers are all welcome to contact CarolinaSTEM.</p>
+      <a href="mailto:carolinastemnc@gmail.com" class="contact-email">carolinastemnc@gmail.com</a>
+      <p class="reply">We typically respond within 24 hours.</p>
+    </div>
+  </div>
+</section>
+</main>
 <footer class="footer">
   <div class="container">
+    <p><a href="about.html">About</a> | <a href="tutoring.html">Tutoring</a> | <a href="ncssm-prep.html">NCSSM Prep</a> | <a href="volunteer.html">Volunteer</a> | <a href="contact.html">Contact</a></p>
     <p>Contact us at <a href="mailto:carolinastemnc@gmail.com">carolinastemnc@gmail.com</a></p>
-    <p>© 2025 CarolinaSTEM. All rights reserved. | <a href="privacy.html" style="color: #38bdf8;">Privacy Policy</a></p>
+    <p>© 2025 CarolinaSTEM. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
-<script>
-  // Get the current page's filename
-  const currentPage = window.location.pathname.split("/").pop();
-
-  // Get all nav links
-  const navLinks = document.querySelectorAll(".nav-links a");
-
-  navLinks.forEach(link => {
-    // If the href matches the current page, add the 'active' class
-    if (link.getAttribute("href") === currentPage) {
-      link.classList.add("active");
-    }
-  });
-</script>
 <script src="script.js"></script>
 </body>
 </html>
