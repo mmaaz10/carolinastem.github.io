@@ -1,105 +1,129 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" href="favicon-final.png" type="image/png" />
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="CarolinaSTEM provides free STEM tutoring to North    Carolina middle and high school students through our student-led nonprofit organization. Request tutoring or volunteer today.">
-  <title>CarolinaSTEM</title>
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CarolinaSTEM | Free STEM Tutoring in North Carolina</title>
+  <meta name="description" content="CarolinaSTEM provides free, one-on-one virtual STEM tutoring to North Carolina middle and high school students. Student-led. Request tutoring or volunteer.">
+  <meta property="og:title" content="CarolinaSTEM | Free STEM Tutoring">
+  <meta property="og:description" content="Free one-on-one virtual STEM tutoring for North Carolina students.">
+  <meta property="og:url" content="https://carolinastem.org/">
+  <link rel="canonical" href="https://carolinastem.org/">
+  <link rel="icon" href="favicon-final.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="top-nav">
   <div class="container">
-    <a href="index.html" class="logo">
-      <img src="favicon-final.png" alt="CarolinaSTEM Logo" class="logo-img">
-      <span class="logo-text">CarolinaSTEM</span>
-    </a>
-    <nav class="nav-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="tutoring.html">Tutoring</a>
-      <a href="volunteer.html">Volunteer</a>
-      <a href="contact.html">Contact</a>
+    <a href="index.html" class="logo"><img src="favicon-final.png" alt="" class="logo-img"><span class="brand"><span><b>Carolina</b>STEM</span><small>STEM FOR EVERYONE</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav-links" id="nav">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="tutoring.html">Tutoring</a><a href="ncssm-prep.html">NCSSM Prep</a><a href="volunteer.html">Volunteer</a><a href="contact.html">Contact</a><a class="nav-cta" href="https://forms.gle/2QkSMZwcgRuzFtA59" target="_blank" rel="noopener">Request Tutoring</a>
     </nav>
   </div>
 </header>
-  <!--
-  <div class="announcement" id="announcement">
-  <span class="announcement-text">
-    Looking for full, 6-week long courses in biology, math, coding, and other subjects? Check out <a href="https://smathtutors.weebly.com/overview.html" target="_blank" rel="noopener noreferrer">SMath Tutoring</a>. Register <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJgn5MF80Zr8JHVbc7erbJmSC-7MuQUoDEdUMuD5OORImJAg/viewform" target="_blank" rel="noopener noreferrer">here!</a>
-  </span>
-    
+<!--
+<div class="announcement" id="announcement">
+  <span>Looking for full, 6-week long courses in biology, math, coding, and other subjects? Check out <a href="https://smathtutors.weebly.com/overview.html" target="_blank" rel="noopener">SMath Tutoring</a>. Register <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJgn5MF80Zr8JHVbc7erbJmSC-7MuQUoDEdUMuD5OORImJAg/viewform" target="_blank" rel="noopener">here!</a></span>
   <button class="close-btn" onclick="closeAnnouncement()">✕</button>
 </div>
-  -->
-  <header class="hero">
-    <div class="container">
-      <h1 id="rotating-text">Free STEM Tutoring for North Carolina Students</h1>
-      <p class="subtitle">
-        CarolinaSTEM is a student-led nonprofit dedicated to making quality STEM education            accessible to all North Carolina middle and high school students through free                 tutoring and engaging outreach that inspires the next generation of scientists,               engineers, and innovators.
-      </p>
-      <div class="button-group">
-  <a href="tutoring.html" class="button primary">Request Tutoring</a>
-  <a href="volunteer.html" class="button secondary">Volunteer With Us</a>
+-->
+<!-- ===== NCSSM ANNOUNCEMENT (temporary) =====
+     Hides itself after the date in data-show-until.
+     To turn it off sooner, add the word hidden to the div, or delete this block. -->
+<div class="promo" data-show-until="2027-02-28">
+  We offer completely <strong>FREE</strong> NCSSM Math Assessment prep! <a href="ncssm-prep.html">Learn more</a>
 </div>
-    </div>
-  </header>
-
-<!-- HOME PAGE BOTTOM SECTIONS -->
-
-<section class="section grey-bg home-section">
+<!-- ===== END ANNOUNCEMENT ===== -->
+<main>
+<section class="hero home-hero">
   <div class="container">
-    <h2 class="text-center" style="color:#1e3a8a;">Why It Matters</h2>
-    <p class="text-center" style="text-align:center;">
-      Many students in North Carolina face challenges accessing high-quality STEM support outside the classroom. 
-      CarolinaSTEM bridges that gap by connecting students with peer tutors who provide personalized guidance, 
-      help build confidence, and spark curiosity in science and math. Our programs give every student the tools to succeed and explore their STEM potential.
-    </p>
-    <div class="text-center" style="margin-top:20px;">
-      <a href="about.html" class="button why-btn">More About Us</a>
+    <svg class="motif" viewBox="0 0 320 280" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M0 60H320M0 120H320M0 180H320M0 240H320M60 0V280M160 0V280M260 0V280"/><path d="M40 20Q160 460 280 20" stroke-width="6"/></svg>
+    <div>
+      <h1>Free STEM Tutoring <em>for North Carolina Students</em></h1>
+      <p class="subtitle">CarolinaSTEM provides free, personalized, one-on-one online STEM tutoring to North Carolina middle and high school students.</p>
+      <div class="button-group">
+        <a href="https://forms.gle/2QkSMZwcgRuzFtA59" target="_blank" rel="noopener" class="button secondary">Request Tutoring</a>
+        <a href="volunteer.html" class="button primary">Volunteer With Us</a>
+      </div>
+      <p class="note"><strong>✓ Free tutoring.</strong> One-on-one. Online.</p>
     </div>
   </div>
 </section>
 
-<section class="section white-bg home-section">
+<section class="section c-left impact">
   <div class="container">
-    <h2 class="text-center" style="color:#1e3a8a;">Intro to Tutoring</h2>
-    <p class="text-center" style="text-align:center;">
-      Our flagship tutoring program connects middle and high school students across North Carolina 
-      with volunteer tutors who provide free one-on-one virtual tutoring in math and science. 
-      Each session is tailored to the student's learning style and pace, helping them build confidence 
-      and develop a genuine interest in STEM.
-    </p>
-    <div class="text-center" style="margin-top:20px;">
-      <a href="tutoring.html" class="button tutoring-btn">Learn More</a>
+    <h2>Making STEM education more accessible through <em>free, personalized tutoring.</em></h2>
+    <div class="stats">
+      <p><span class="stat" data-count="10" data-suffix="+">10+</span>Students impacted</p>
+      <p><span class="stat" data-count="10" data-suffix="+">10+</span>Tutoring hours</p>
+      <p><span class="stat" data-count="7" data-suffix="">7</span>Subjects offered</p>
     </div>
   </div>
 </section>
 
-<section class="section grey-bg home-section">
+<section class="section c-dome">
   <div class="container">
-    <h2 class="text-center" style="color:#1e3a8a;">Get Involved</h2>
-    <p class="text-center" style="text-align:center;">
-      CarolinaSTEM is growing fast! Soon, we'll open opportunities for volunteers and supporters to help expand STEM access across North Carolina. 
-      Stay tuned and join our mailing list to be the first to know when applications open.
-    </p>
-    <div class="text-center" style="margin-top:20px;">
-      <a href="https://forms.gle/A83GnDhWEtL3auiw7" target="_blank" class="button volunteer-btn">Join the Interest List</a>
+    <h2>Intro to <em>Tutoring</em></h2>
+    <p>Our flagship tutoring program connects middle and high school students across North Carolina with volunteer tutors who provide free one-on-one virtual tutoring in math and science. Each session is tailored to the student's learning style and pace, helping them build confidence and develop a genuine interest in STEM.</p>
+    <ul class="chips"><li>Math I</li><li>Math II</li><li>Math III</li><li>Precalculus</li><li>Biology</li><li>Chemistry</li><li class="chip-link"><a href="ncssm-prep.html">NCSSM Math Assessment Prep</a></li></ul>
+    <a href="tutoring.html" class="button">Learn More</a>
+  </div>
+</section>
+
+<section class="section c-left grey-bg">
+  <div class="container">
+    <h2>Why It <em>Matters</em></h2>
+    <p>Many students in North Carolina face challenges accessing high-quality STEM support outside the classroom. CarolinaSTEM bridges that gap by connecting students with peer tutors who provide personalized guidance, help build confidence, and spark curiosity in science and math. Our programs give every student the tools to succeed and explore their STEM potential.</p>
+    <div class="cards why">
+      <div class="card"><h3>Free</h3><p>Tutoring is entirely free.</p></div>
+      <div class="card"><h3>One-on-one</h3><p>Instruction personalized to each student.</p></div>
+      <div class="card"><h3>Student-led</h3><p>Mentorship from student volunteers.</p></div>
+      <div class="card"><h3>Flexible</h3><p>Homework, test prep, or a whole lesson.</p></div>
+      <div class="card"><h3>Virtual</h3><p>Join sessions online.</p></div>
     </div>
   </div>
 </section>
 
-  <footer class="footer">
+<section class="section">
   <div class="container">
+    <h2>Our Team, <em>student-led.</em></h2>
+    <div class="cards">
+      <div class="card"><span class="initials" aria-hidden="true">MM</span><h3>Mohammed Maaz</h3><p>Founder &amp; President, Head of Science Tutoring</p></div>
+      <div class="card"><span class="initials" aria-hidden="true">ZK</span><h3>Zaid Khurram</h3><p>Cofounder &amp; Vice President, Head of Math Tutoring</p></div>
+      <div class="card"><span class="initials" aria-hidden="true">MK</span><h3>Mazin Khurram</h3><p>Advisor</p></div>
+    </div>
+    <a href="about.html" class="button">More About Us</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS: add real quotes (with permission), then remove "hidden" -->
+<section class="section" hidden>
+  <div class="container"><h2>What Families Say</h2><div class="cards"></div></div>
+</section>
+
+<section class="section c-left grey-bg">
+  <div class="container">
+    <h2>Get <em>Involved</em></h2>
+    <p>CarolinaSTEM is growing fast! Soon, we'll open opportunities for volunteers and supporters to help expand STEM access across North Carolina. Stay tuned and join our interest list to be the first to know when applications open.</p>
+    <a href="https://forms.gle/A83GnDhWEtL3auiw7" target="_blank" rel="noopener" class="button">Join the Interest List</a>
+  </div>
+</section>
+
+<section class="section c-dome cta">
+  <div class="container">
+    <h2>Ready for some help in math or science?</h2>
+    <a href="https://forms.gle/2QkSMZwcgRuzFtA59" target="_blank" rel="noopener" class="button secondary">Request Tutoring</a>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="container">
+    <p><a href="about.html">About</a> | <a href="tutoring.html">Tutoring</a> | <a href="ncssm-prep.html">NCSSM Prep</a> | <a href="volunteer.html">Volunteer</a> | <a href="contact.html">Contact</a></p>
     <p>Contact us at <a href="mailto:carolinastemnc@gmail.com">carolinastemnc@gmail.com</a></p>
-    <p>© 2025 CarolinaSTEM. All rights reserved. | <a href="privacy.html" style="color: #38bdf8;">Privacy Policy</a></p>
+    <p>© 2025 CarolinaSTEM. All rights reserved. | <a href="privacy.html">Privacy Policy</a></p>
   </div>
 </footer>
-    
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
